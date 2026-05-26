@@ -1,0 +1,287 @@
+body {
+    font-family: "Sansation", sans-serif;
+    font-size: 14pt
+}
+
+body.app-page {
+    margin: 0;
+    background: #292E39
+}
+
+.layout-shell {
+    width: 100%
+}
+
+.layout-sidebar {
+    width: 13%;
+    vertical-align: top;
+    background: #434c5e
+}
+
+font {
+    color: #ebcb8b;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 10px
+}
+
+.layout-main {
+    width: 87%;
+    vertical-align: top
+}
+
+p {
+    color: #d8dee9
+}
+
+.layout-main > p, table+ p, .layout-main > p, h4, form > p:nth-child(1), b {
+    padding-left: 2.5%
+}
+
+.rule-row, .rule-cell {
+    background: #2e3440;
+    height: 1px
+}
+
+body.panel-page {
+    background: #434c5e
+}
+
+.nav-row, .data-row {
+    background: #434c5e;
+    padding: 5px
+}
+
+.form-row, .form-row td {
+    background: #2e3440
+}
+
+.ubb-tag {
+    color: #bf616a;
+}
+
+body.login-page {
+    background: #292E39
+}
+
+body.login-page a:link, body.login-page a:visited {
+    color: #666699
+}
+
+body.login-page a:active {
+    color: #CCCCFF
+}
+
+.login-frame {
+    background-color: unset
+}
+
+.login-brand {
+    background-color: #5e81ac;
+    border-radius: 10px 10px 0 0
+}
+
+.login-brand-small, .login-brand-title, .login-brand-version {
+    color: #d8dee9
+}
+
+.login-brand-small {
+    font-size: small
+}
+
+.login-brand-title {
+    font-size: x-large;
+    font-weight: 700
+}
+
+.login-brand-version {
+    font-size: xx-small
+}
+
+.login-panel {
+    background-color: #434c5e
+}
+
+.login-error {
+    background-color: #bf616a;
+    color: #eceff4;
+    font-size: small;
+    font-weight: 700
+}
+
+.login-label {
+    font-size: medium;
+    font-weight: 700;
+    margin: 14px;
+    line-height: 55px
+}
+
+.login-option {
+    font-size: x-small
+}
+
+input[type="submit" i] {
+    font-size: large;
+    width: 30%;
+    padding: 10px;
+    background-color: #4c566a;
+    color: #d8dee9;
+    border: 1px solid #434c5e;
+    border-radius: 5px;
+}
+
+input[type="submit" i]:hover {
+    border-color: #88c0d0
+}
+
+A:link {
+    color: #a3be8c;
+    text-decoration: none;
+    font-weight: 400
+}
+
+A:visited {
+    color: #a3be8c;
+    text-decoration: none;
+    font-weight: 400
+}
+
+A:active {
+    color: #ebcb8b;
+    text-decoration: none;
+    font-weight: 400
+}
+
+A:hover {
+    color: #ebcb8b;
+    font-weight: 400;
+    text-transform: none
+}
+
+A.black {
+    color: #d8dee9;
+    font-weight: 700
+}
+
+A.black:hover {
+    color: #d8dee9;
+    font-weight: 700;
+    text-transform: none
+}
+
+A.black:visited {
+    color: #d8dee9;
+    font-weight: 700
+}
+
+A.black:active {
+    font-weight: 700
+}
+
+A.redbold {
+    color: #bf616a;
+    font-weight: 700
+}
+
+A.redbold:hover {
+    color: #bf616a;
+    font-weight: 700;
+    text-transform: none
+}
+
+A.redbold:visited {
+    color: #bf616a;
+    font-weight: 700
+}
+
+A.redbold:active {
+    font-weight: 700
+}
+
+h1, h4 {
+    color: #5e81ac
+}
+
+h1 {
+    font-family: "Sansation", sans-serif;
+    font-size: 16pt;
+    font-weight: 700;
+    padding-top: 20px;
+    padding-left: 2.5%
+}
+
+table {
+    font-family: "Sansation", sans-serif;
+    font-size: 10pt
+}
+
+th {
+    color: e5e9f0;
+    text-align: left;
+    background: #2e3440 !important;
+    vertical-align: bottom
+}
+
+td {
+    color: #d8dee9
+}
+
+tr {
+    vertical-align: top
+}
+
+ul {
+    margin-top: ".6em";
+    margin-bottom: 0;
+    list-style-type: disc;
+    margin-left: "1.5em";
+    padding-left: "0em";
+    margin-right: "1.5em";
+}
+
+li {
+    margin-bottom: ".7em";
+    clear: both
+}
+
+ol {
+    margin-top: ".5em";
+    margin-bottom: 0;
+    margin-left: "2.1em";
+    padding-left: "0em";
+    margin-right: "2.1em"
+}
+
+pre {
+    font-family: "Sansation", sans-serif;
+    font-size: 8pt;
+    /* #292E39-space: normal */
+}
+
+textarea, input[type="text" i], input[type="password" i] {
+    width: 99%;
+    background-color: #81a1c1;
+    color: #e5e9f0;
+    border-radius: 7px;
+    padding: 8px;
+    border: 3px solid #8fbcbb;
+    margin: 10px 0 10px 0
+}
+
+.black:nth-child(1) {
+    color: #bf616a;
+    font-weight: 400;
+    text-decoration: line-through
+}
+
+.black:nth-child(1):hover {
+    color: #bf616a;
+    font-weight: 400;
+    text-decoration: line-through
+}
+
+#awaymsg {
+    color: #ebcb8b;
+    font-weight: 300;
+    font-size: 14px
+}

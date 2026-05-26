@@ -1,0 +1,226 @@
+body {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 8pt
+}
+
+body.app-page {
+    margin: 0;
+    background: #FFFFFF
+}
+
+.layout-shell {
+    width: 100%
+}
+
+.layout-sidebar {
+    width: 13%;
+    vertical-align: top;
+    background: #EEEEEE
+}
+
+.layout-main {
+    width: 87%;
+    vertical-align: top
+}
+
+.rule-row,
+.rule-cell {
+    background: #000000;
+    height: 1px
+}
+
+body.panel-page {
+    background: #EEEEEE
+}
+
+.nav-row,
+.data-row {
+    background: #EEEEEE
+}
+
+.form-row,
+.form-row td {
+    background: #E0E0E0
+}
+
+.ubb-tag {
+    color: #CC0000;
+    font-weight: bold
+}
+
+body.login-page {
+    background: white
+}
+
+body.login-page a:link,
+body.login-page a:visited {
+    color: #666699
+}
+
+body.login-page a:active {
+    color: #CCCCFF
+}
+
+.login-frame {
+    background-color: #999999
+}
+
+.login-brand {
+    background-color: #001E8A
+}
+
+.login-brand-small,
+.login-brand-title,
+.login-brand-version {
+    color: white
+}
+
+.login-brand-small {
+    font-size: x-small
+}
+
+.login-brand-title {
+    font-size: small;
+    font-weight: bold
+}
+
+.login-brand-version {
+    font-size: xx-small
+}
+
+.login-panel {
+    background-color: #EEEEEE
+}
+
+.login-error {
+    background-color: #FFFFFF;
+    color: red;
+    font-size: small;
+    font-weight: bold
+}
+
+.login-label {
+    font-size: small;
+    font-weight: bold
+}
+
+.login-option {
+    font-size: x-small
+}
+
+A:link {
+    color: #0000A0;
+    text-decoration: none;
+    font-weight: normal
+}
+
+A:visited {
+    color: #0000A0;
+    text-decoration: none;
+    font-weight: normal
+}
+
+A:active {
+    color: #FF0000;
+    text-decoration: none;
+    font-weight: normal
+}
+
+A:hover {
+    color: #FF0000;
+    text-decoration: underline;
+    font-weight: normal;
+    text-transform: none
+}
+
+A.black {
+    color: black;
+    font-weight: bold
+}
+
+A.black:hover {
+    color: #FF0000;
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: none
+}
+
+A.black:visited {
+    color: #000000;
+    font-weight: bold
+}
+
+A.black:active {
+    font-weight: bold
+}
+
+A.redbold {
+    color: #FF0000;
+    font-weight: bold
+}
+
+A.redbold:hover {
+    color: #FF0000;
+    text-decoration: underline;
+    font-weight: bold;
+    text-transform: none
+}
+
+A.redbold:visited {
+    color: #FF0000;
+    font-weight: bold
+}
+
+A.redbold:active {
+    font-weight: bold
+}
+
+h1 {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 16pt;
+    font-weight: bold;
+    color: #000000
+}
+
+table {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 8pt
+}
+
+th {
+    text-align: left;
+    background: #DADADA;
+    vertical-align: bottom;
+}
+
+tr {
+    vertical-align: top;
+}
+
+ul {
+    margin-top: ".6em";
+    margin-bottom: 0;
+    list-style-type: disc;
+    margin-left: "1.5em";
+    padding-left: "0em";
+    margin-right: "1.5em";
+}
+
+li {
+    margin-bottom: ".7em";
+    clear: both;
+}
+
+ol {
+    margin-top: ".5em";
+    margin-bottom: 0;
+    margin-left: "2.1em";
+    padding-left: "0em";
+    margin-right: "2.1em"
+}
+
+pre {
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    white-space: normal
+}
